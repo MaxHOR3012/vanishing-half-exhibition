@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8893A"/>
+      <stop offset="1" stop-color="#F4B866"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/>
+      <feColorMatrix values="0 0 0 0 0.2  0 0 0 0 0.12  0 0 0 0 0.08  0 0 0 .16 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <!-- one twin seen from behind, feet at 0,0 -->
+    <g id="legs">
+      <path fill="#7A4C33" d="M-13 -44 L-5 -44 L-6 -4 L-12 -4 Z M5 -44 L13 -44 L12 -4 L6 -4 Z"/>
+      <ellipse fill="#2B1E17" cx="-9" cy="-2" rx="7" ry="3.5"/>
+      <ellipse fill="#2B1E17" cx="9" cy="-2" rx="7" ry="3.5"/>
+    </g>
+  </defs>
+
+  <!-- sky + sun -->
+  <rect width="800" height="560" fill="url(#sky)"/>
+  <circle cx="545" cy="318" r="150" fill="#F7D38E"/>
+  <circle cx="545" cy="318" r="112" fill="#FAE2AE"/>
+  <path fill="#F3C27A" opacity=".7" d="M0 120 C160 108 300 128 470 116 S720 104 800 116 L800 132 C680 124 560 138 420 132 S120 128 0 136 Z"/>
+  <path fill="#F3C27A" opacity=".6" d="M80 196 C240 186 380 204 560 192 S760 186 800 190 L800 202 C700 198 560 210 400 206 S180 204 80 206 Z"/>
+
+  <!-- far city (Stella's way) -->
+  <g fill="#C98B5E" opacity=".75">
+    <rect x="598" y="268" width="22" height="62"/><rect x="624" y="250" width="18" height="80"/>
+    <rect x="646" y="282" width="26" height="48"/><rect x="676" y="238" width="16" height="92"/>
+    <rect x="696" y="272" width="30" height="58"/><rect x="730" y="290" width="20" height="40"/>
+  </g>
+
+  <!-- tree line -->
+  <path fill="#8C8F5E" d="M0 330 L0 296 C20 288 30 300 44 290 C58 278 72 296 88 286 C106 276 118 298 136 290 C156 280 170 300 190 292 C214 284 228 302 250 296 C276 290 300 306 330 300 C360 296 390 310 430 306 L560 318 L560 330 Z"/>
+  <!-- water (bayou) -->
+  <path fill="#9DBDB8" d="M0 330 L470 330 C420 340 300 346 180 344 C110 343 40 346 0 350 Z"/>
+
+  <!-- fields -->
+  <path fill="#D9984E" d="M0 350 C140 340 300 336 460 330 L800 330 L800 560 L0 560 Z"/>
+  <path fill="#C7843F" d="M0 410 C170 392 330 400 520 384 C640 374 740 380 800 376 L800 560 L0 560 Z"/>
+  <path fill="#A9A061" d="M0 470 C150 452 300 470 460 460 C600 452 720 462 800 456 L800 560 L0 560 Z"/>
+
+  <!-- Mallard houses (Desiree's way) -->
+  <g>
+    <rect x="150" y="322" width="26" height="18" fill="#F2ECE1"/>
+    <path d="M146 324 L163 310 L180 324 Z" fill="#A8432A"/>
+    <rect x="186" y="326" width="20" height="14" fill="#EADFCB"/>
+    <path d="M183 328 L196 317 L209 328 Z" fill="#A8432A"/>
+    <rect x="160" y="330" width="6" height="10" fill="#7A4C33"/>
+  </g>
+
+  <!-- the road and the fork -->
+  <path fill="#F3E3C7" d="M300 560 C330 520 372 488 392 452 L408 452 C428 488 470 520 520 560 Z"/>
+  <path fill="#F3E3C7" d="M392 456 C360 410 250 370 176 340 L188 340 C262 364 372 398 402 444 Z"/>
+  <path fill="#EBD8BA" d="M398 446 C430 398 540 360 640 332 L652 333 C566 362 444 402 410 456 Z"/>
+  <!-- dashed line on Stella's road -->
+  <path d="M410 440 C460 396 548 362 640 336" fill="none" stroke="#C98B5E" stroke-width="2" stroke-dasharray="7 8" opacity=".8"/>
+
+  <!-- Desiree: curly hair, rust dress, suitcase -->
+  <g transform="translate(338 522)">
+    <use href="#legs"/>
+    <path fill="#A8432A" d="M-24 -148 C-30 -120 -34 -92 -40 -42 L40 -42 C34 -92 30 -120 24 -148 C12 -154 -12 -154 -24 -148 Z"/>
+    <path fill="#8F3622" d="M-28 -98 L28 -98 L29 -92 L-29 -92 Z"/>
+    <path fill="#8A5A3C" d="M-24 -146 C-34 -130 -38 -108 -40 -82 L-33 -80 C-30 -104 -26 -124 -20 -138 Z"/>
+    <path fill="#8A5A3C" d="M24 -146 C34 -130 40 -106 44 -84 L37 -82 C33 -104 28 -124 20 -138 Z"/>
+    <rect x="-6" y="-166" width="12" height="20" rx="4" fill="#8A5A3C"/>
+    <g fill="#2B1E17">
+      <circle cx="0" cy="-184" r="22"/><circle cx="-18" cy="-176" r="11"/><circle cx="18" cy="-176" r="11"/>
+      <circle cx="-14" cy="-198" r="11"/><circle cx="14" cy="-198" r="11"/><circle cx="0" cy="-206" r="11"/>
+      <circle cx="-22" cy="-188" r="8"/><circle cx="22" cy="-188" r="8"/>
+    </g>
+    <!-- suitcase -->
+    <rect x="34" y="-78" width="40" height="30" rx="4" fill="#5C3A25"/>
+    <rect x="46" y="-84" width="16" height="8" rx="3" fill="none" stroke="#5C3A25" stroke-width="3"/>
+    <rect x="34" y="-66" width="40" height="3" fill="#E8893A"/>
+  </g>
+
+  <!-- Stella: sleek bun, teal dress, a bit faded -->
+  <g transform="translate(474 516)">
+    <use href="#legs"/>
+    <path fill="#2F6676" d="M-22 -146 C-26 -118 -28 -94 -34 -42 L34 -42 C28 -94 26 -118 22 -146 C10 -152 -10 -152 -22 -146 Z"/>
+    <path fill="#24525F" d="M-25 -98 L25 -98 L26 -92 L-26 -92 Z"/>
+    <path fill="#9A6A49" d="M-22 -144 C-32 -128 -36 -108 -38 -84 L-31 -82 C-28 -104 -24 -122 -18 -136 Z"/>
+    <path fill="#9A6A49" d="M22 -144 C30 -128 32 -108 30 -86 L23 -86 C25 -106 22 -124 18 -136 Z"/>
+    <rect x="-6" y="-164" width="12" height="20" rx="4" fill="#9A6A49"/>
+    <ellipse cx="0" cy="-184" rx="19" ry="22" fill="#2B1E17"/>
+    <circle cx="0" cy="-170" r="9" fill="#2B1E17"/><path d="M-12 -170 Q0 -164 12 -170" fill="none" stroke="#4A3528" stroke-width="2"/>
+    <!-- small handbag -->
+    <path d="M24 -88 C24 -100 38 -100 38 -88" fill="none" stroke="#2B1E17" stroke-width="2.5"/>
+    <rect x="20" y="-88" width="22" height="18" rx="3" fill="#2B1E17"/>
+  </g>
+
+  <!-- cypress with Spanish moss, left -->
+  <g>
+    <path fill="#1D4B59" d="M58 560 L66 300 L84 300 L96 560 Z"/>
+    <path fill="#1D4B59" d="M-10 330 C-20 280 20 250 44 262 C46 226 92 214 112 240 C140 222 178 246 166 280 C196 290 192 330 160 336 C140 350 100 344 80 336 C50 350 0 352 -10 330 Z"/>
+    <path fill="#2E6170" d="M8 300 C20 280 46 276 60 288 C76 270 110 270 124 290 C100 296 70 300 40 306 C24 310 10 308 8 300 Z"/>
+    <g fill="none" stroke="#9FB0A0" stroke-width="3" stroke-linecap="round" opacity=".9">
+      <path d="M20 336 C18 360 24 376 20 398"/><path d="M38 340 C40 368 34 384 38 410"/>
+      <path d="M110 340 C108 366 114 382 110 404"/><path d="M128 338 C130 360 126 372 130 392"/>
+      <path d="M146 334 C144 352 148 362 146 378"/>
+    </g>
+  </g>
+
+  <!-- grass, right -->
+  <g fill="#7E8550">
+    <path d="M700 560 C704 520 712 500 722 488 C716 512 714 536 716 560 Z"/>
+    <path d="M730 560 C730 512 744 486 760 474 C750 504 744 532 746 560 Z"/>
+    <path d="M760 560 C766 526 780 506 796 498 C786 520 780 540 778 560 Z"/>
+    <path d="M680 560 C682 534 690 518 700 510 C694 528 692 544 694 560 Z"/>
+  </g>
+
+  <rect width="800" height="560" filter="url(#grain)"/>
+</svg>

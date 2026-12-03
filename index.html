@@ -33,34 +33,9 @@
     <p class="lede">Desiree and Stella Vignes are twins. They look the same. They have the same family and the same home town. But in 1968, one twin comes home. The other twin is gone.</p>
   </div>
 
-  <figure class="twins-art">
-    <svg viewBox="0 0 440 300" role="img" aria-labelledby="tw-t">
-      <title id="tw-t">Drawing of the twins Desiree and Stella side by side. Desiree on the left is in color. Stella on the right is grey and pale.</title>
-      <defs>
-        <g id="girl">
-          <!-- dress / shoulders -->
-          <path fill="#A8432A" d="M18 300 C22 238 52 214 86 206 L134 206 C168 214 198 238 202 300 Z"/>
-          <!-- collar -->
-          <path fill="#F2ECE1" d="M84 206 C92 224 104 228 110 214 C116 228 128 224 136 206 Z"/>
-          <!-- neck -->
-          <rect fill="#B9875F" x="93" y="160" width="34" height="52" rx="12"/>
-          <!-- face -->
-          <ellipse fill="#C79B74" cx="110" cy="118" rx="40" ry="50"/>
-          <!-- 1950s curled hair -->
-          <path fill="#2B1E17" d="M66 128 C56 74 82 50 112 50 C146 50 168 76 156 128 C166 140 160 160 146 164 C152 138 148 108 132 94 C116 104 94 104 76 96 C68 112 66 138 74 164 C60 160 56 140 66 128 Z"/>
-          <!-- closed eye + mouth, kept minimal -->
-          <path fill="none" stroke="#2B1E17" stroke-width="2.2" stroke-linecap="round" d="M88 122 q8 5 16 0"/>
-          <path fill="none" stroke="#2B1E17" stroke-width="2.2" stroke-linecap="round" d="M118 122 q8 5 16 0"/>
-          <path fill="none" stroke="#2B1E17" stroke-width="2.2" stroke-linecap="round" d="M102 146 q8 4 16 0"/>
-        </g>
-      </defs>
-      <use href="#girl" class="desiree-fig" transform="translate(0 0)"/>
-      <use href="#girl" class="stella-fig" transform="translate(440 0) scale(-1 1)"/>
-      <line x1="220" y1="20" x2="220" y2="300" class="split"/>
-      <text x="40" y="26" class="nm d">DESIREE</text>
-      <text x="400" y="26" class="nm s" text-anchor="end">STELLA</text>
-    </svg>
-    <figcaption>Desiree and Stella (our drawing). Stella is pale because she disappears from her family.</figcaption>
+  <figure class="hero-art">
+    <img src="assets/sketch/hero.svg" alt="Our drawing: the twins seen from behind, standing where a road splits. Desiree in red carries a suitcase. The left road goes to the small houses of Mallard. Stella in blue looks at the right road, which goes to a city." width="800" height="560">
+    <figcaption>Our drawing: one road goes back to Mallard, the other goes to a new life.</figcaption>
   </figure>
 </section>
 
@@ -92,6 +67,7 @@
 
   <div class="profiles">
     <article class="profile desiree">
+      <img class="portrait" src="assets/sketch/desiree.svg" alt="" width="120" height="120">
       <h3>Desiree</h3>
       <p class="tagline">leaves and comes back</p>
       <dl>
@@ -107,6 +83,7 @@
     </article>
 
     <article class="profile stella">
+      <img class="portrait" src="assets/sketch/stella.svg" alt="" width="120" height="120">
       <h3>Stella</h3>
       <p class="tagline">leaves and never comes back</p>
       <dl>
@@ -139,22 +116,22 @@
 
   <div class="idmap" data-view="both">
     <div class="core" aria-hidden="true"><span>Identity</span></div>
-    <article class="factor f1"><h3>Family</h3>
+    <article class="factor f1"><img class="icon" src="assets/sketch/family.svg" alt="" width="120" height="120"><h3>Family</h3>
       <p class="d">Goes back to her mother when she needs help.</p>
       <p class="s">Never talks to her mother or sister again.</p></article>
-    <article class="factor f2"><h3>Race</h3>
+    <article class="factor f2"><img class="icon" src="assets/sketch/race.svg" alt="" width="120" height="120"><h3>Race</h3>
       <p class="d">Lives as a Black woman.</p>
       <p class="s">Lives as a white woman and hides the truth.</p></article>
-    <article class="factor f3"><h3>Appearance</h3>
+    <article class="factor f3"><img class="icon" src="assets/sketch/appearance.svg" alt="" width="120" height="120"><h3>Appearance</h3>
       <p class="d">Has light skin. Her daughter Jude has very dark skin, so people in Mallard do not like Jude.</p>
       <p class="s">Has light skin, so she can pretend to be white.</p></article>
-    <article class="factor f4"><h3>Origin</h3>
+    <article class="factor f4"><img class="icon" src="assets/sketch/origin.svg" alt="" width="120" height="120"><h3>Origin</h3>
       <p class="d">Mallard felt like a prison, but it is still her home.</p>
       <p class="s">Mallard is a secret. She can never talk about it.</p></article>
-    <article class="factor f5"><h3>Social expectations</h3>
+    <article class="factor f5"><img class="icon" src="assets/sketch/expectations.svg" alt="" width="120" height="120"><h3>Social expectations</h3>
       <p class="d">Does not follow the rules. She marries a man with dark skin.</p>
       <p class="s">Goes even further than Mallard: from light skin to "white".</p></article>
-    <article class="factor f6"><h3>Personal choices</h3>
+    <article class="factor f6"><img class="icon" src="assets/sketch/choices.svg" alt="" width="120" height="120"><h3>Personal choices</h3>
       <p class="d">Makes her choices in the open.</p>
       <p class="s">Makes her biggest choice in secret.</p></article>
   </div>
@@ -166,6 +143,8 @@
     <span class="room-no">03</span>
     <h2 id="h-paths">Two Paths</h2>
   </div>
+
+  <figure class="paths-art"><img src="assets/sketch/paths.svg" alt="Our drawing: one road splits in two. The red road goes back to Mallard, the dashed blue road goes to the city." width="1000" height="240" loading="lazy"></figure>
 
   <ol class="timeline">
     <li class="shared"><span class="yr">1938</span><p>The twins are born in Mallard.</p></li>
@@ -204,6 +183,7 @@
   <div class="room-head">
     <span class="room-no">04</span>
     <h2 id="h-quotes">Literary Analysis</h2>
+    <img class="book" src="assets/sketch/book.svg" alt="" width="200" height="140">
   </div>
 
   <div class="quotes">
@@ -246,13 +226,14 @@
     <p>The novel shows that race is not only about your body. Laws, rules and other people decide a lot about who you are. But the results are very real. Our identity is partly our own choice, and partly other people decide it for us. Our exhibition asks: what do you have to give up to belong somewhere? And what do you lose when you leave a part of yourself behind?</p>
     <p class="sig">Curated by <span class="names">Max · Adrian · Johannes</span></p>
   </div>
+  <img class="skyline" src="assets/sketch/skyline.svg" alt="" width="1000" height="160" loading="lazy">
 </section>
 
 </main>
 
 <footer class="site-foot">
   <p><strong>Two Halves</strong>: a student exhibition on Brit Bennett, <i>The Vanishing Half</i> (2020), Part One.</p>
-  <p class="small">Photos: Marion Post Wolcott, Melrose, Louisiana, 1940. Library of Congress, public domain, via Wikimedia Commons. Drawing of the twins: our own.</p>
+  <p class="small">Photos: Marion Post Wolcott, Melrose, Louisiana, 1940. Library of Congress, public domain, via Wikimedia Commons. All drawings: our own.</p>
 </footer>
 
 <script src="script.js"></script>

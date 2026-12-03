@@ -8,7 +8,8 @@ Reine statische Website (HTML/CSS/JS), läuft auf Handy und Desktop.
 - `index.html` – Inhalt: Mallard + die fünf Punkte aus der Aufgabe
 - `style.css` – Design
 - `script.js` – Umschalter der Identity Map
-- `assets/img/` – zwei gemeinfreie Fotos (Melrose, Louisiana, 1940), Nachweis im Footer. Die Zwillings-Illustration ist direkt in `index.html` gezeichnet.
+- `assets/img/` – zwei gemeinfreie Fotos (Melrose, Louisiana, 1940), Nachweis im Footer.
+- `assets/sketch/` – eigene Zeichnungen als SVG (Titelbild, Porträts, Icons der Identity Map, Weg-Grafik, Buch, Skyline).
 
 ## Noch von der Gruppe zu ergänzen
 

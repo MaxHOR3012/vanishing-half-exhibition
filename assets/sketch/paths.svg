@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240">
+  <rect width="1000" height="240" fill="#F7EFE2"/>
+  <circle cx="500" cy="150" r="90" fill="#F7D38E"/>
+  <path fill="#A9B89A" d="M0 150 C90 140 160 152 260 146 C360 140 440 150 560 146 C680 142 800 150 1000 144 L1000 240 L0 240 Z"/>
+  <path fill="#D9984E" d="M0 176 C200 166 380 174 560 168 C740 162 880 172 1000 166 L1000 240 L0 240 Z"/>
+  <!-- Mallard, left -->
+  <rect x="90" y="122" width="44" height="28" fill="#F2ECE1"/><path d="M84 124 L112 102 L140 124 Z" fill="#A8432A"/>
+  <rect x="106" y="132" width="10" height="18" fill="#7A4C33"/>
+  <rect x="148" y="128" width="32" height="22" fill="#EADFCB"/><path d="M144 130 L164 114 L184 130 Z" fill="#A8432A"/>
+  <path d="M40 150 L44 96 L50 96 L54 150 Z" fill="#1D4B59"/>
+  <path d="M18 104 C16 84 36 78 46 84 C54 70 76 74 78 88 C88 92 84 108 70 108 C50 112 26 112 18 104 Z" fill="#1D4B59"/>
+  <!-- city, right -->
+  <g fill="#7E9AA2"><rect x="820" y="90" width="26" height="58"/><rect x="850" y="66" width="22" height="82"/><rect x="876" y="100" width="30" height="48"/><rect x="910" y="78" width="20" height="70"/><rect x="934" y="108" width="26" height="40"/></g>
+  <!-- road -->
+  <path fill="#F3E3C7" d="M452 240 C470 214 490 196 494 182 L506 182 C510 196 530 214 548 240 Z"/>
+  <path d="M500 184 C440 160 260 158 160 152" fill="none" stroke="#A8432A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M500 184 C560 160 740 156 860 150" fill="none" stroke="#2F6676" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 10"/>
+</svg>
