@@ -13,7 +13,7 @@ Reine statische Website (HTML/CSS/JS), läuft auf Handy und Desktop.
 ## Noch von der Gruppe zu ergänzen
 
 1. **Teil 4 – Zitate:** Die drei gestrichelten Kästen `[Quotation: …]` durch die exakten Zitate aus dem eigenen Buch ersetzen und `p. [__]` mit der Seitenzahl füllen.
-2. **Teil 5 – Namen:** `[Name] · [Name] …` durch die Namen der Gruppe ersetzen.
+2. ~~Teil 5 – Namen~~ erledigt (Max, Adrian, Johannes).
 3. Fakten in Teil 1 und 3 kurz mit dem Buch abgleichen.
 
 ## Auf GitHub Pages veröffentlichen
